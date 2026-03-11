@@ -1,0 +1,318 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CC2B0945-4A30-1046-507B-3BFCB5EC48A2}|Assembly-CSharp.csproj|e:\\workspace\\unityprojects\\mybehaviourtree\\assets\\behaviortree\\runtime\\scripts\\core\\btrootasset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC2B0945-4A30-1046-507B-3BFCB5EC48A2}|Assembly-CSharp.csproj|solutionrelative:assets\\behaviortree\\runtime\\scripts\\core\\btrootasset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC2B0945-4A30-1046-507B-3BFCB5EC48A2}|Assembly-CSharp.csproj|e:\\workspace\\unityprojects\\mybehaviourtree\\assets\\behaviortree\\runtime\\scripts\\core\\blackboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC2B0945-4A30-1046-507B-3BFCB5EC48A2}|Assembly-CSharp.csproj|solutionrelative:assets\\behaviortree\\runtime\\scripts\\core\\blackboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AF64FB2-5A39-9768-A2D9-D99EFECAF82D}|Assembly-CSharp-Editor.csproj|e:\\workspace\\unityprojects\\mybehaviourtree\\assets\\behaviortree\\editor\\scripts\\core\\stylesheetutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AF64FB2-5A39-9768-A2D9-D99EFECAF82D}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\behaviortree\\editor\\scripts\\core\\stylesheetutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AF64FB2-5A39-9768-A2D9-D99EFECAF82D}|Assembly-CSharp-Editor.csproj|e:\\workspace\\unityprojects\\mybehaviourtree\\assets\\behaviortree\\editor\\scripts\\core\\btgraphinspector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AF64FB2-5A39-9768-A2D9-D99EFECAF82D}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\behaviortree\\editor\\scripts\\core\\btgraphinspector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AF64FB2-5A39-9768-A2D9-D99EFECAF82D}|Assembly-CSharp-Editor.csproj|e:\\workspace\\unityprojects\\mybehaviourtree\\assets\\behaviortree\\editor\\scripts\\core\\bteditorbasenode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AF64FB2-5A39-9768-A2D9-D99EFECAF82D}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\behaviortree\\editor\\scripts\\core\\bteditorbasenode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AF64FB2-5A39-9768-A2D9-D99EFECAF82D}|Assembly-CSharp-Editor.csproj|e:\\workspace\\unityprojects\\mybehaviourtree\\assets\\behaviortree\\editor\\scripts\\blackboard\\addbbentrybox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AF64FB2-5A39-9768-A2D9-D99EFECAF82D}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\behaviortree\\editor\\scripts\\blackboard\\addbbentrybox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AF64FB2-5A39-9768-A2D9-D99EFECAF82D}|Assembly-CSharp-Editor.csproj|e:\\workspace\\unityprojects\\mybehaviourtree\\assets\\behaviortree\\editor\\scripts\\core\\elementselectparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AF64FB2-5A39-9768-A2D9-D99EFECAF82D}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\behaviortree\\editor\\scripts\\core\\elementselectparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AF64FB2-5A39-9768-A2D9-D99EFECAF82D}|Assembly-CSharp-Editor.csproj|e:\\workspace\\unityprojects\\mybehaviourtree\\assets\\behaviortree\\editor\\scripts\\core\\bteditorwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AF64FB2-5A39-9768-A2D9-D99EFECAF82D}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\behaviortree\\editor\\scripts\\core\\bteditorwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC2B0945-4A30-1046-507B-3BFCB5EC48A2}|Assembly-CSharp.csproj|e:\\workspace\\unityprojects\\mybehaviourtree\\assets\\behaviortree\\other\\resutility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC2B0945-4A30-1046-507B-3BFCB5EC48A2}|Assembly-CSharp.csproj|solutionrelative:assets\\behaviortree\\other\\resutility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC2B0945-4A30-1046-507B-3BFCB5EC48A2}|Assembly-CSharp.csproj|E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\assets\\behaviortree\\runtime\\scripts\\core\\btmachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC2B0945-4A30-1046-507B-3BFCB5EC48A2}|Assembly-CSharp.csproj|solutionrelative:assets\\behaviortree\\runtime\\scripts\\core\\btmachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC2B0945-4A30-1046-507B-3BFCB5EC48A2}|Assembly-CSharp.csproj|E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\assets\\behaviortree\\other\\myscenemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC2B0945-4A30-1046-507B-3BFCB5EC48A2}|Assembly-CSharp.csproj|solutionrelative:assets\\behaviortree\\other\\myscenemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC2B0945-4A30-1046-507B-3BFCB5EC48A2}|Assembly-CSharp.csproj|E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\assets\\behaviortree\\other\\singletonbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC2B0945-4A30-1046-507B-3BFCB5EC48A2}|Assembly-CSharp.csproj|solutionrelative:assets\\behaviortree\\other\\singletonbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC2B0945-4A30-1046-507B-3BFCB5EC48A2}|Assembly-CSharp.csproj|E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\assets\\behaviortree\\runtime\\scripts\\core\\liststack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC2B0945-4A30-1046-507B-3BFCB5EC48A2}|Assembly-CSharp.csproj|solutionrelative:assets\\behaviortree\\runtime\\scripts\\core\\liststack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC2B0945-4A30-1046-507B-3BFCB5EC48A2}|Assembly-CSharp.csproj|E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\assets\\behaviortree\\runtime\\scripts\\core\\btruntimecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC2B0945-4A30-1046-507B-3BFCB5EC48A2}|Assembly-CSharp.csproj|solutionrelative:assets\\behaviortree\\runtime\\scripts\\core\\btruntimecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC2B0945-4A30-1046-507B-3BFCB5EC48A2}|Assembly-CSharp.csproj|E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\assets\\behaviortree\\other\\listdict.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC2B0945-4A30-1046-507B-3BFCB5EC48A2}|Assembly-CSharp.csproj|solutionrelative:assets\\behaviortree\\other\\listdict.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC2B0945-4A30-1046-507B-3BFCB5EC48A2}|Assembly-CSharp.csproj|E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\assets\\behaviortree\\other\\debugtool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC2B0945-4A30-1046-507B-3BFCB5EC48A2}|Assembly-CSharp.csproj|solutionrelative:assets\\behaviortree\\other\\debugtool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC2B0945-4A30-1046-507B-3BFCB5EC48A2}|Assembly-CSharp.csproj|E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\assets\\behaviortree\\other\\gameframework.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC2B0945-4A30-1046-507B-3BFCB5EC48A2}|Assembly-CSharp.csproj|solutionrelative:assets\\behaviortree\\other\\gameframework.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC2B0945-4A30-1046-507B-3BFCB5EC48A2}|Assembly-CSharp.csproj|E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\assets\\behaviortree\\runtime\\scripts\\core\\behaviourtree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC2B0945-4A30-1046-507B-3BFCB5EC48A2}|Assembly-CSharp.csproj|solutionrelative:assets\\behaviortree\\runtime\\scripts\\core\\behaviourtree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BTRootAsset.cs",
+              "DocumentMoniker": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Runtime\\Scripts\\Core\\BTRootAsset.cs",
+              "RelativeDocumentMoniker": "Assets\\BehaviorTree\\Runtime\\Scripts\\Core\\BTRootAsset.cs",
+              "ToolTip": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Runtime\\Scripts\\Core\\BTRootAsset.cs",
+              "RelativeToolTip": "Assets\\BehaviorTree\\Runtime\\Scripts\\Core\\BTRootAsset.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T14:04:30.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Blackboard.cs",
+              "DocumentMoniker": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Runtime\\Scripts\\Core\\Blackboard.cs",
+              "RelativeDocumentMoniker": "Assets\\BehaviorTree\\Runtime\\Scripts\\Core\\Blackboard.cs",
+              "ToolTip": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Runtime\\Scripts\\Core\\Blackboard.cs",
+              "RelativeToolTip": "Assets\\BehaviorTree\\Runtime\\Scripts\\Core\\Blackboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T14:04:25.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StylesheetUtils.cs",
+              "DocumentMoniker": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Editor\\Scripts\\Core\\StylesheetUtils.cs",
+              "RelativeDocumentMoniker": "Assets\\BehaviorTree\\Editor\\Scripts\\Core\\StylesheetUtils.cs",
+              "ToolTip": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Editor\\Scripts\\Core\\StylesheetUtils.cs",
+              "RelativeToolTip": "Assets\\BehaviorTree\\Editor\\Scripts\\Core\\StylesheetUtils.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T14:03:55.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BTGraphInspector.cs",
+              "DocumentMoniker": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Editor\\Scripts\\Core\\BTGraphInspector.cs",
+              "RelativeDocumentMoniker": "Assets\\BehaviorTree\\Editor\\Scripts\\Core\\BTGraphInspector.cs",
+              "ToolTip": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Editor\\Scripts\\Core\\BTGraphInspector.cs",
+              "RelativeToolTip": "Assets\\BehaviorTree\\Editor\\Scripts\\Core\\BTGraphInspector.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T14:03:40.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BTEditorBaseNode.cs",
+              "DocumentMoniker": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Editor\\Scripts\\Core\\BTEditorBaseNode.cs",
+              "RelativeDocumentMoniker": "Assets\\BehaviorTree\\Editor\\Scripts\\Core\\BTEditorBaseNode.cs",
+              "ToolTip": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Editor\\Scripts\\Core\\BTEditorBaseNode.cs",
+              "RelativeToolTip": "Assets\\BehaviorTree\\Editor\\Scripts\\Core\\BTEditorBaseNode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T14:03:34.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddBBEntryBox.cs",
+              "DocumentMoniker": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Editor\\Scripts\\Blackboard\\AddBBEntryBox.cs",
+              "RelativeDocumentMoniker": "Assets\\BehaviorTree\\Editor\\Scripts\\Blackboard\\AddBBEntryBox.cs",
+              "ToolTip": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Editor\\Scripts\\Blackboard\\AddBBEntryBox.cs",
+              "RelativeToolTip": "Assets\\BehaviorTree\\Editor\\Scripts\\Blackboard\\AddBBEntryBox.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T14:03:26.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ElementSelectParams.cs",
+              "DocumentMoniker": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Editor\\Scripts\\Core\\ElementSelectParams.cs",
+              "RelativeDocumentMoniker": "Assets\\BehaviorTree\\Editor\\Scripts\\Core\\ElementSelectParams.cs",
+              "ToolTip": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Editor\\Scripts\\Core\\ElementSelectParams.cs",
+              "RelativeToolTip": "Assets\\BehaviorTree\\Editor\\Scripts\\Core\\ElementSelectParams.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T14:03:14.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BTEditorWindow.cs",
+              "DocumentMoniker": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Editor\\Scripts\\Core\\BTEditorWindow.cs",
+              "RelativeDocumentMoniker": "Assets\\BehaviorTree\\Editor\\Scripts\\Core\\BTEditorWindow.cs",
+              "ToolTip": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Editor\\Scripts\\Core\\BTEditorWindow.cs",
+              "RelativeToolTip": "Assets\\BehaviorTree\\Editor\\Scripts\\Core\\BTEditorWindow.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T14:03:00.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ResUtility.cs",
+              "DocumentMoniker": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Other\\ResUtility.cs",
+              "RelativeDocumentMoniker": "Assets\\BehaviorTree\\Other\\ResUtility.cs",
+              "ToolTip": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Other\\ResUtility.cs",
+              "RelativeToolTip": "Assets\\BehaviorTree\\Other\\ResUtility.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAIwCoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T13:58:51.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BTMachine.cs",
+              "DocumentMoniker": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Runtime\\Scripts\\Core\\BTMachine.cs",
+              "RelativeDocumentMoniker": "Assets\\BehaviorTree\\Runtime\\Scripts\\Core\\BTMachine.cs",
+              "ToolTip": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Runtime\\Scripts\\Core\\BTMachine.cs",
+              "RelativeToolTip": "Assets\\BehaviorTree\\Runtime\\Scripts\\Core\\BTMachine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvyIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T13:58:23.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ListStack.cs",
+              "DocumentMoniker": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Runtime\\Scripts\\Core\\ListStack.cs",
+              "RelativeDocumentMoniker": "Assets\\BehaviorTree\\Runtime\\Scripts\\Core\\ListStack.cs",
+              "ToolTip": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Runtime\\Scripts\\Core\\ListStack.cs",
+              "RelativeToolTip": "Assets\\BehaviorTree\\Runtime\\Scripts\\Core\\ListStack.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAewNAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T13:56:39.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BTRuntimeContext.cs",
+              "DocumentMoniker": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Runtime\\Scripts\\Core\\BTRuntimeContext.cs",
+              "RelativeDocumentMoniker": "Assets\\BehaviorTree\\Runtime\\Scripts\\Core\\BTRuntimeContext.cs",
+              "ToolTip": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Runtime\\Scripts\\Core\\BTRuntimeContext.cs",
+              "RelativeToolTip": "Assets\\BehaviorTree\\Runtime\\Scripts\\Core\\BTRuntimeContext.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAywC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T13:56:04.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ListDict.cs",
+              "DocumentMoniker": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Other\\ListDict.cs",
+              "RelativeDocumentMoniker": "Assets\\BehaviorTree\\Other\\ListDict.cs",
+              "ToolTip": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Other\\ListDict.cs",
+              "RelativeToolTip": "Assets\\BehaviorTree\\Other\\ListDict.cs",
+              "ViewState": "AgIAALcAAAAAAAAAAAAlwOYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T13:51:21.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MySceneManager.cs",
+              "DocumentMoniker": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Other\\MySceneManager.cs",
+              "RelativeDocumentMoniker": "Assets\\BehaviorTree\\Other\\MySceneManager.cs",
+              "ToolTip": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Other\\MySceneManager.cs",
+              "RelativeToolTip": "Assets\\BehaviorTree\\Other\\MySceneManager.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAACgAAAB4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T13:44:16.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DebugTool.cs",
+              "DocumentMoniker": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Other\\DebugTool.cs",
+              "RelativeDocumentMoniker": "Assets\\BehaviorTree\\Other\\DebugTool.cs",
+              "ToolTip": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Other\\DebugTool.cs",
+              "RelativeToolTip": "Assets\\BehaviorTree\\Other\\DebugTool.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T13:42:35.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GameFramework.cs",
+              "DocumentMoniker": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Other\\GameFramework.cs",
+              "RelativeDocumentMoniker": "Assets\\BehaviorTree\\Other\\GameFramework.cs",
+              "ToolTip": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Other\\GameFramework.cs",
+              "RelativeToolTip": "Assets\\BehaviorTree\\Other\\GameFramework.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAUwLYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T13:39:56.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SingletonBase.cs",
+              "DocumentMoniker": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Other\\SingletonBase.cs",
+              "RelativeDocumentMoniker": "Assets\\BehaviorTree\\Other\\SingletonBase.cs",
+              "ToolTip": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Other\\SingletonBase.cs",
+              "RelativeToolTip": "Assets\\BehaviorTree\\Other\\SingletonBase.cs",
+              "ViewState": "AgIAANgAAAAAAAAAAIA4wPIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T13:37:54.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BehaviourTree.cs",
+              "DocumentMoniker": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Runtime\\Scripts\\Core\\BehaviourTree.cs",
+              "RelativeDocumentMoniker": "Assets\\BehaviorTree\\Runtime\\Scripts\\Core\\BehaviourTree.cs",
+              "ToolTip": "E:\\WorkSpace\\UnityProjects\\MyBehaviourTree\\Assets\\BehaviorTree\\Runtime\\Scripts\\Core\\BehaviourTree.cs",
+              "RelativeToolTip": "Assets\\BehaviorTree\\Runtime\\Scripts\\Core\\BehaviourTree.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAIA4wFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T13:35:45.199Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

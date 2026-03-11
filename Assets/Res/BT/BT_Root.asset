@@ -1,0 +1,228 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-7587262051705840805
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7a7888250068314a90ecb9379ef2193, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Name: BTDecoBBIntAsset
+  keySelector:
+    _key: IntParam1
+    typeVar: 0
+  value: 10
+  compare: 1
+--- !u!114 &-6276075928767445195
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 60ed9f3cbeacec84da1c24f033270f42, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _graphdata:
+    _name: BTSelectAsset
+    _position: {x: 914, y: 531}
+    _description: 
+  _decorators: []
+  _services: []
+  _observerAborts: 0
+  _children:
+  - {fileID: 7634237769657346425}
+  - {fileID: -3135643636937386910}
+--- !u!114 &-4487047668776131228
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37a606d0981803d46af1ef2fe0beb09a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _graphdata:
+    _name: BTSequencerAsset
+    _position: {x: 893, y: 735}
+    _description: 
+  _decorators: []
+  _services: []
+  _observerAborts: 0
+  _children:
+  - {fileID: -3456154406923798706}
+  - {fileID: 7503030993659433297}
+  - {fileID: -1980426823265804103}
+--- !u!114 &-3456154406923798706
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7ccefc7ff22dbb4b99877c7b9a5d031, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _graphdata:
+    _name: BTLogAsset
+    _position: {x: 1206, y: 708}
+    _description: 
+  _decorators: []
+  _services: []
+  _observerAborts: 0
+  log: "\u5F00\u59CB\u7B49\u5F85"
+--- !u!114 &-3135643636937386910
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7ccefc7ff22dbb4b99877c7b9a5d031, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _graphdata:
+    _name: BTLogAsset
+    _position: {x: 1212, y: 555}
+    _description: 
+  _decorators: []
+  _services: []
+  _observerAborts: 3
+  log: 
+--- !u!114 &-1980426823265804103
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7ccefc7ff22dbb4b99877c7b9a5d031, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _graphdata:
+    _name: BTLogAsset
+    _position: {x: 1206, y: 920}
+    _description: 
+  _decorators: []
+  _services: []
+  _observerAborts: 0
+  log: "\u7B49\u5F85\u7ED3\u675F"
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ca3056b47f806540a7a9d2950658a7f, type: 3}
+  m_Name: BT_Root
+  m_EditorClassIdentifier: 
+  _mainAsset: {fileID: 4268170188179400181}
+  _unlinkAsset: []
+  Blackboard: {fileID: 11400000, guid: f61214d61c950764fa25509dbbb16470, type: 2}
+--- !u!114 &4268170188179400181
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06cfbecf2653c5d40ae1bc80ab7fe3b8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _graphdata:
+    _name: BTParallerAsset
+    _position: {x: 609, y: 512}
+    _description: 
+  _decorators: []
+  _services: []
+  _observerAborts: 0
+  _children:
+  - {fileID: 4535579490553414407}
+  - {fileID: -6276075928767445195}
+  - {fileID: -4487047668776131228}
+  sucReturn: 0
+  failReturn: 0
+  sucTriggerCount: 0
+  failTriggerCount: 0
+--- !u!114 &4535579490553414407
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7ccefc7ff22dbb4b99877c7b9a5d031, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _graphdata:
+    _name: BTLogAsset
+    _position: {x: 914, y: 330}
+    _description: 
+  _decorators: []
+  _services: []
+  _observerAborts: 0
+  log: 
+--- !u!114 &7503030993659433297
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 02bf6b27f5de9934595fe2292945740c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _graphdata:
+    _name: BTWaitAsset
+    _position: {x: 1200, y: 812}
+    _description: 
+  _decorators: []
+  _services: []
+  _observerAborts: 0
+  ms: 3000
+--- !u!114 &7634237769657346425
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7ccefc7ff22dbb4b99877c7b9a5d031, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _graphdata:
+    _name: BTLogAsset
+    _position: {x: 1212, y: 415}
+    _description: 
+  _decorators:
+  - {fileID: -7587262051705840805}
+  _services: []
+  _observerAborts: 3
+  log: IntParam1 is over than 10
